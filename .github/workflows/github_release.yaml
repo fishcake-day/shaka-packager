@@ -53,7 +53,7 @@ jobs:
       release_id: ${{ steps.draft_release.outputs.id }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
         with:
           path: src
           ref: ${{ needs.setup.outputs.tag }}
@@ -97,7 +97,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
         with:
           path: src
           ref: ${{ needs.setup.outputs.tag }}
@@ -148,7 +148,7 @@ jobs:
         run: git config --global core.autocrlf false
 
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
         with:
           path: src
           ref: ${{ needs.setup.outputs.tag }}
@@ -192,7 +192,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
         with:
           path: src
           ref: ${{ github.event.inputs.ref || github.ref }}
