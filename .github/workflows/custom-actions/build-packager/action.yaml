@@ -54,7 +54,7 @@ runs:
 
     - name: Force Python 2 to support ancient build system (non-Linux only)
       if: runner.os != 'Linux'
-      uses: actions/setup-python@v2
+      uses: actions/setup-python@v7
       with:
         python-version: '2.x'
 
